@@ -1013,7 +1013,7 @@ footer a{color:var(--text-2)}
       <div class="rule"><div class="big">= „nem”</div><p>A tartózkodás a gyakorlatban nem segíti az igen oldalt: a küszöböket az összes tagállamhoz mérik.</p></div>
     </div>
 
-    <div class="note reveal" style="margin-bottom:clamp(28px,4vh,44px)"><p><strong>Esélylatolgatás – megvan a 65%? (2026. dec. 8.)</strong> A 12 engedélyező ország (≈28,6%) + Franciaország (≈15,2%, dec. 4-én bejelentette az igent) = <strong>13 ország, ≈43,9%</strong>. Ha Németország (≈18,6%) is igennel szavaz: <strong>14 ország, ≈62,4%</strong> – ekkor már csak <strong>1 ország és ≈2,6 százalékpont</strong> hiányzik. Ezt egyedül hozza Spanyolország (→ ≈73,4%), Lengyelország (→ ≈70,6%) vagy Románia (→ ≈66,7%), de két kisebb ország is elég (pl. Magyarország + Görögország). Németország nélkül viszont a 65% gyakorlatilag elérhetetlen: a maradék 13 ország együtt is csak ≈37,6%. <strong>Saját becslés:</strong> ha december 15-én szavaznak és Németország igennel voksol, az elfogadás nagyon valószínű (≈90%); a szavazás esetleges elhalasztását is beleszámolva <strong>≈70–80%</strong> esély van a decemberi EU-s jóváhagyásra (korábban ≈60–70%). Az emelés oka: a TAD már „lehetséges szavazással” szerepel a napirenden, a Bizottság szerint decemberben valószínű a szavazás, és Musk is még ebben a hónapban várja a jóváhagyást. A december 15-i napirenden a TAD „lehetséges szavazással” szerepel, Musk pedig még ebben a hónapban várja a jóváhagyást. Nem hivatalos előrejelzés – próbáld ki lent a szimulátorban (<em>+ DE igen</em>, majd <em>+ DE, ES igen</em>).</p></div>
+    <div class="note reveal" style="margin-bottom:clamp(28px,4vh,44px)"><p><strong>Esélylatolgatás – megvan a 65%? (2026. dec. 8.)</strong> A 12 engedélyező ország (≈28,6%) + Franciaország (≈15,2%, dec. 4-én bejelentette az igent) = <strong>13 ország, ≈43,9%</strong>. Ha Németország (≈18,6%) is igennel szavaz: <strong>14 ország, ≈62,4%</strong> – ekkor már csak <strong>1 ország és ≈2,6 százalékpont</strong> hiányzik. Ezt egyedül hozza Spanyolország (→ ≈73,4%), Lengyelország (→ ≈70,6%) vagy Románia (→ ≈66,7%), de két kisebb ország is elég (pl. Magyarország + Görögország). Németország nélkül viszont a 65% gyakorlatilag elérhetetlen: a maradék 13 ország együtt is csak ≈37,6%. <strong>Saját becslés:</strong> ha december 15-én szavaznak és Németország igennel voksol, az elfogadás nagyon valószínű (≈90%); a szavazás esetleges elhalasztását is beleszámolva <strong>≈70–80%</strong> esély van a decemberi EU-s jóváhagyásra (korábban ≈60–70%). Az emelés oka: a TAD már „lehetséges szavazással” szerepel a napirenden, a Bizottság szerint decemberben valószínű a szavazás, és Musk is még ebben a hónapban várja a jóváhagyást. A december 15-i napirenden a TAD „lehetséges szavazással” szerepel, Musk pedig még ebben a hónapban várja a jóváhagyást. Nem hivatalos előrejelzés – próbáld ki lent a szimulátorban (<em>+ DE igen</em>, majd <em>+ DE, ES igen</em>, <em>+ DE, RO igen</em> vagy <em>+ DE, HU, GR igen</em>).</p></div>
 
     <div class="scen reveal">
       <div class="sc a">
@@ -1059,9 +1059,11 @@ footer a{color:var(--text-2)}
       <div class="sim-top">
         <h4>Próbáld ki: szavazásszimulátor</h4>
         <div class="presets">
-          <button class="chip" data-preset="now">Mai állás (+ FR igen)</button>
+          <button class="chip" data-preset="now">Mai állás (12 + FR igen)</button>
           <button class="chip" data-preset="de">+ DE igen</button>
           <button class="chip" data-preset="big3">+ DE, ES igen</button>
+          <button class="chip" data-preset="ro">+ DE, RO igen</button>
+          <button class="chip" data-preset="small">+ DE, HU, GR igen</button>
           <button class="chip" data-preset="block">DE+ES+PL+SE nem</button>
           <button class="chip" data-preset="reset">Mind tartózkodik</button>
         </div>
@@ -1409,9 +1411,11 @@ footer a{color:var(--text-2)}
   });
   function preset(p){
     order.forEach(function(c){vote[c]='a'});
-    if(p==='now'||p==='big3'||p==='de'){Object.keys(APPROVED).forEach(function(c){vote[c]='y'});vote.FR='y';OBJ.forEach(function(c){vote[c]='n'})}
+    if(p==='now'||p==='big3'||p==='de'||p==='ro'||p==='small'){Object.keys(APPROVED).forEach(function(c){vote[c]='y'});vote.FR='y';OBJ.forEach(function(c){vote[c]='n'})}
     if(p==='big3'){['DE','ES'].forEach(function(c){vote[c]='y'})}
     if(p==='de'){vote.DE='y'}
+    if(p==='ro'){['DE','RO'].forEach(function(c){vote[c]='y'})}
+    if(p==='small'){['DE','HU','GR'].forEach(function(c){vote[c]='y'})}
     if(p==='block'){order.forEach(function(c){vote[c]='y'});['DE','ES','PL','SE'].forEach(function(c){vote[c]='n'})}
     render();
   }
