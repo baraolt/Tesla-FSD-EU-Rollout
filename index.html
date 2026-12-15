@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FSD Európában – mi az, mi kell hozzá, mikor jön?</title>
-<meta name="description" content="Közérthető, magyar nyelvű összefoglaló a Tesla FSD (Supervised) V14 európai bevezetéséről (új nevén Tesla Assisted Driving, TAD): Autopilot vs. FSD, feltételek, szoftverágak és a legfrissebb v14.3.13, EU-s jóváhagyás és a decemberi szavazás lehetséges kimenetelei.">
+<meta name="description" content="Közérthető, magyar nyelvű összefoglaló a Tesla FSD (Supervised) V14 európai bevezetéséről (új nevén Tesla Assisted Driving, TAD): Autopilot vs. FSD, feltételek, szoftverágak és a legfrissebb v14.3.13, EU-s jóváhagyás: a december 15-i szavazáson megszavazták, a bevezetés januárban indulhat.">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <script>(function(){try{var t=localStorage.getItem("fsd-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <meta property="og:title" content="FSD Európában – közérthetően">
-<meta property="og:description" content="Autopilot vs. V14 FSD, mi kell hozzá, hol engedélyezett, és mi történhet a decemberi EU-s szavazáson.">
+<meta property="og:description" content="Autopilot vs. V14 FSD, mi kell hozzá, hol engedélyezett, és és mi jön a december 15-i EU-s igen után.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="hu_HU">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -523,6 +523,37 @@ footer a{color:var(--text-2)}
 @media (max-width:700px){.hero-top.gag .sub,.hero-top.gag .eyebrow{opacity:.12}}
 .rename-note{display:inline-block;margin-top:10px;font-size:.82rem;color:var(--text-2)}
 .rename-note b{color:var(--text-strong);font-weight:600}
+/* ===== Karácsonyi folytatás: hó, Télapó, banner, fények ===== */
+.snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;opacity:0;transition:opacity 1.2s}
+.snow.on{opacity:1}
+.xlights{position:absolute;left:0;right:0;top:var(--nav-h);height:60px;z-index:2;pointer-events:none;opacity:0;transition:opacity .6s}
+.xlights svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.xlights path{fill:none;stroke:#3a3f47;stroke-width:2;vector-effect:non-scaling-stroke}
+.xlights i{position:absolute;width:9px;height:13px;margin-left:-4.5px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 9px 2px var(--c);transform-origin:50% 0}
+.xlights i::before{content:"";position:absolute;left:1.5px;top:-4px;width:6px;height:5px;border-radius:1px;background:#3a3f47}
+.xlights.on,.xlights.party{opacity:1}
+.xlights.on i{animation:xtw 2.6s ease-in-out infinite;animation-delay:var(--d)}
+.xlights.party i{animation:xblink .46s steps(1) infinite;animation-delay:var(--pd)}
+@keyframes xtw{0%,100%{opacity:1}50%{opacity:.4;box-shadow:0 0 2px 0 var(--c)}}
+@keyframes xblink{0%{opacity:1}50%{opacity:.12;box-shadow:none}}
+.banner-row{margin:.1em 0 1em}
+.vote-banner{position:relative;display:inline-flex;align-items:center;gap:.45em;padding:.6em 1.4em .62em;font:800 clamp(.88rem,2.3vw,1.25rem)/1.1 Inter,"Helvetica Neue",Arial,sans-serif;letter-spacing:.02em;color:#fff;white-space:nowrap;
+  background:linear-gradient(180deg,#e0213b,#a50d23);border-radius:6px;box-shadow:0 8px 20px rgba(0,0,0,.28);outline:2px dashed rgba(255,214,120,.75);outline-offset:-6px;
+  opacity:0;clip-path:inset(-12px -12px -12px 100%)}
+.vote-banner .pin{position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff2b0,#e0a816 55%,#8a5d00);box-shadow:0 2px 3px rgba(0,0,0,.45);opacity:0}
+.vote-banner .pin.l{left:9px}.vote-banner .pin.r{right:9px}
+.vote-banner.on{opacity:1;clip-path:inset(-12px -12px -12px 0)}
+.vote-banner.on .pin{opacity:1}
+.santa{position:absolute;left:0;top:0;width:120px;height:220px;z-index:5;pointer-events:none;visibility:hidden;will-change:transform}
+.santa svg{display:block;width:100%;height:100%;overflow:visible}
+.santa .bob{transform-box:view-box;transform-origin:60px 200px}
+.santa #sLegL{transform-box:view-box;transform-origin:52px 138px}
+.santa #sLegR{transform-box:view-box;transform-origin:68px 138px}
+.santa #sArmL{transform-box:view-box;transform-origin:42px 84px}
+.santa #sArmR{transform-box:view-box;transform-origin:78px 84px}
+.santa .bubble{left:-45%;top:-14%}
+.kling{position:absolute;z-index:6;font:900 clamp(16px,2.2vw,24px)/1 Inter,sans-serif;color:var(--amber);letter-spacing:.04em;opacity:0;pointer-events:none;white-space:nowrap;text-shadow:0 1px 0 rgba(0,0,0,.25);transform:translate(-50%,-50%)}
+@media (prefers-reduced-motion:reduce){.xlights i{animation:none!important}}
 </style>
 </head>
 <body>
@@ -556,7 +587,7 @@ footer a{color:var(--text-2)}
     <a href="#szoftver">Szoftverágak</a>
     <a href="#eu">EU-s jóváhagyás – térkép</a>
     <a href="#menetrend">Mi várható?</a>
-    <a href="#szavazas">Decemberi szavazás</a>
+    <a href="#szavazas">Megszavazva: dec. 15.</a>
     <a href="#gyik">Gyakori kérdések</a>
     <a href="videok/">FSD tesztvideók ↗</a>
     <a href="#forrasok">Források</a>
@@ -568,11 +599,14 @@ footer a{color:var(--text-2)}
 <!-- HERO -->
 <section class="hero">
   <div class="lanes" aria-hidden="true"><i></i><i></i><i class="dash"></i></div>
+  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+  <div class="xlights" id="xLights" aria-hidden="true"></div>
   <div class="hero-top reveal">
-    <div class="eyebrow">Közérthető összefoglaló · 2026 ősz</div>
+    <div class="eyebrow">Közérthető összefoglaló · 2026 tél</div>
     <h1 id="heroTitle"><span class="fsd-word" id="fsdWord">FSD<span class="tad-sign" id="tadSign" aria-hidden="true"><i class="nail l"></i><i class="nail r"></i><b>TAD</b></span><span class="kopp l" id="koppL" aria-hidden="true">KOPP!</span><span class="kopp r" id="koppR" aria-hidden="true">KOPP!</span></span> Európában<span class="sr"> – új nevén TAD, Tesla Assisted Driving</span></h1>
-    <p class="sub">Mi az, amit ma a legtöbb európai Tesla tud, mitől más a V14 FSD – Európában már <strong>Tesla Assisted Driving (TAD)</strong> néven –, mi kell hozzá, és mi dőlhet el decemberben Brüsszelben.</p>
-    <button class="replay" id="replayBtn" type="button" aria-label="Az átnevezés animáció újrajátszása">🍺 Átnevezés újra</button>
+    <div class="banner-row"><div class="vote-banner" id="voteBanner"><i class="pin l" aria-hidden="true"></i><i class="pin r" aria-hidden="true"></i><span aria-hidden="true">🎄</span>Megszavazva &amp; jóváhagyva<span aria-hidden="true">🎄</span></div></div>
+    <p class="sub">Mi az, amit ma a legtöbb európai Tesla tud, mitől más a V14 FSD – Európában már <strong>Tesla Assisted Driving (TAD)</strong> néven –, mi kell hozzá – és mi jön most, hogy <strong>december 15-én Brüsszelben megszavazták</strong> az EU-szintű jóváhagyást.</p>
+    <button class="replay" id="replayBtn" type="button" aria-label="Az átnevezés és a karácsonyi animáció újrajátszása">🎅 Animáció újra</button>
     <div class="bavarian" id="bav" aria-hidden="true">
       <svg viewBox="0 0 120 220">
         <g class="flip" id="bFlip"><g class="bob" id="bBob">
@@ -580,7 +614,7 @@ footer a{color:var(--text-2)}
           <g id="bArmL">
             <path d="M44 82 L36 104" stroke="#f4f1ea" stroke-width="10" stroke-linecap="round"/>
             <path d="M36 104 L34 117" stroke="#f0c39b" stroke-width="8" stroke-linecap="round"/>
-            <g transform="translate(20 106)">
+            <g id="bMug" transform="translate(20 106)">
               <rect x="0" y="4" width="17" height="24" rx="3" fill="#e9a62b" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/>
               <rect x="2.5" y="8" width="2.5" height="17" rx="1" fill="#fff" opacity=".45"/>
               <path d="M-1 6 Q8 -3 18 6 Q19 9 16 9 L1 9 Q-2 9 -1 6Z" fill="#fffdf6"/>
@@ -636,19 +670,76 @@ footer a{color:var(--text-2)}
       </svg>
       <div class="bubble" id="bavBubble">Prost! 🍺</div>
     </div>
+    <div class="santa" id="santa" aria-hidden="true">
+      <svg viewBox="0 0 120 220">
+        <g class="bob" id="sBob">
+          <!-- hátsó kar: sörkorsó -->
+          <g id="sArmR">
+            <path d="M78 84 L86 106" stroke="#c4122b" stroke-width="11" stroke-linecap="round"/>
+            <g id="sMug" transform="translate(82 106)">
+              <rect x="0" y="4" width="17" height="24" rx="3" fill="#e9a62b" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/>
+              <rect x="2.5" y="8" width="2.5" height="17" rx="1" fill="#fff" opacity=".45"/>
+              <path d="M-1 6 Q8 -3 18 6 Q19 9 16 9 L1 9 Q-2 9 -1 6Z" fill="#fffdf6"/>
+              <path d="M17 10 h4 a3 3 0 0 1 3 3 v6 a3 3 0 0 1 -3 3 h-4" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2.5"/>
+            </g>
+            <circle cx="87" cy="109" r="6.5" fill="#fff"/>
+            <circle cx="88" cy="117" r="5.2" fill="#1f6b3d"/>
+          </g>
+          <!-- lábak -->
+          <g id="sLegL">
+            <rect x="45" y="134" width="13" height="44" rx="5" fill="#b30f27"/>
+            <rect x="43.5" y="173" width="16" height="7" rx="3" fill="#fff"/>
+            <path d="M44 180 h15 v8 q0 5 -5 5 h-17 q-4 0 -4 -4 q0 -5 6 -6z" fill="#1b1b1b"/>
+          </g>
+          <g id="sLegR">
+            <rect x="62" y="134" width="13" height="44" rx="5" fill="#b30f27"/>
+            <rect x="60.5" y="173" width="16" height="7" rx="3" fill="#fff"/>
+            <path d="M61 180 h15 v8 q0 5 -5 5 h-17 q-4 0 -4 -4 q0 -5 6 -6z" fill="#1b1b1b"/>
+          </g>
+          <!-- kabát, has, öv -->
+          <path d="M38 80 Q38 68 52 68 L68 68 Q82 68 83 80 L88 128 Q89 142 74 142 L46 142 Q31 142 32 128 Z" fill="#d7142f"/>
+          <ellipse cx="58" cy="114" rx="28" ry="25" fill="#d7142f"/>
+          <rect x="55" y="68" width="8" height="70" rx="3" fill="#fff"/>
+          <rect x="30" y="134" width="60" height="10" rx="5" fill="#fff"/>
+          <rect x="31" y="106" width="58" height="9" rx="2" fill="#1b1b1b"/>
+          <rect x="52" y="103.5" width="14" height="14" rx="2" fill="none" stroke="#f2c14e" stroke-width="2.6"/>
+          <!-- fej -->
+          <circle cx="60" cy="50" r="15" fill="#f3c9a5"/>
+          <circle cx="53.5" cy="47" r="1.8" fill="#2a1a10"/><circle cx="64" cy="47" r="1.8" fill="#2a1a10"/>
+          <path d="M50 43.5 q3.5 -2.2 7 0 M60.5 43.5 q3.5 -2.2 7 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="49" cy="53" r="3.3" fill="#ef8f7a" opacity=".55"/><circle cx="69" cy="53" r="3.3" fill="#ef8f7a" opacity=".55"/>
+          <path d="M43 50 Q42 70 50 81 Q55 88 60 88 Q65 88 70 81 Q78 70 77 50 Q72 60 60 60 Q48 60 43 50Z" fill="#fbfbf8"/>
+          <path d="M47 78 q3 5 6 2 q3 6 7 2 q4 5 7 -1 q3 3 5 -3" stroke="#e6e6e0" stroke-width="1.2" fill="none"/>
+          <path d="M49 58 Q54 52 59.5 56 Q65 52 71 58 Q65 62 59.5 59.5 Q54 62 49 58Z" fill="#fff" stroke="#e2e2dc" stroke-width=".6"/>
+          <circle cx="59" cy="54" r="3.2" fill="#e8907a"/>
+          <!-- sapka -->
+          <path d="M45 37 Q46 14 64 12 Q82 13 91 31 L86 35 Q80 25 74 37 Z" fill="#d7142f"/>
+          <circle cx="90" cy="34" r="5.6" fill="#fff"/>
+          <rect x="42" y="34" width="36" height="9" rx="4.5" fill="#fff"/>
+          <!-- elülső kar -->
+          <g id="sArmL">
+            <path d="M42 84 L34 106" stroke="#d7142f" stroke-width="11" stroke-linecap="round"/>
+            <circle cx="33" cy="109" r="6.5" fill="#fff"/>
+            <circle cx="33" cy="117" r="5.2" fill="#1f6b3d"/>
+          </g>
+        </g>
+      </svg>
+      <div class="bubble" id="santaBubble">Ho-ho-hó! 🎅</div>
+    </div>
+    <div class="kling" id="kling" aria-hidden="true">KLING! 🍻</div>
   </div>
   <div class="reveal">
     <div class="hero-stats">
       <div class="hero-stat"><b class="mono">12 / 27</b><span>EU-tagállam engedélyezte</span></div>
       <div class="hero-stat"><b class="mono">≈ 28,6%</b><span>az EU népességéből</span></div>
       <div class="hero-stat"><b class="mono">v14.3.13</b><span>legfrissebb TAD-verzió (2026.45.3.1, dec. 7.)</span></div>
-      <div class="hero-stat"><b>Dec. 15.</b><span>TCMV-ülés, lehetséges szavazás – Franciaország igennel szavaz</span></div>
+      <div class="hero-stat"><b>Dec. 15. ✓</b><span>TCMV: megszavazva – egyetlen tagállam sem szavazott nemmel</span></div>
     </div>
     <div class="cta" style="margin:0 auto">
       <a class="btn" href="#autopilot">Kezdjük az alapokkal</a>
       <a class="btn ghost" href="#eu">EU-s helyzet</a>
     </div>
-    <div class="updated">Utolsó frissítés: 2026. december 8.</div>
+    <div class="updated">Utolsó frissítés: 2026. december 15.</div>
   </div>
 </section>
 
@@ -914,7 +1005,7 @@ footer a{color:var(--text-2)}
     <div class="sec-head reveal">
       <div class="num">05 · Jóváhagyás</div>
       <h2>Hol tart az EU-s jóváhagyás?</h2>
-      <p>A holland RDW április 10-én adott <strong>ideiglenes EU-típusjóváhagyást</strong> (2018/858/EU rendelet, 39. cikk – kivétel új technológiákra). Ez önmagában csak Hollandiában érvényes, de a többi tagállam egyenként elismerheti. Eddig tizenkét ország tette meg – legutóbb Olaszország, az első nagy tagállam. December 4-én pedig Franciaország jelentette be, hogy a december 15-i EU-s szavazáson igennel szavaz.</p>
+      <p>A holland RDW április 10-én adott <strong>ideiglenes EU-típusjóváhagyást</strong> (2018/858/EU rendelet, 39. cikk – kivétel új technológiákra). Ez önmagában csak Hollandiában érvényes, de a többi tagállam egyenként elismerheti. Eddig tizenkét ország tette meg – legutóbb Olaszország, az első nagy tagállam. <strong>December 15-én pedig a TCMV megszavazta az EU-szintű jóváhagyást</strong> – az Európai Bizottság szerint egyetlen tagállam sem szavazott ellene. A Bizottság januárban fogadja el a határozatot, amellyel Hollandia mind a 27 tagállamra érvényes EU-típusjóváhagyást adhat; a Tesla szerint a szoftver kész, a bevezetés a közzététel után indul.</p>
     </div>
 
     <div class="map-layout reveal">
@@ -944,7 +1035,7 @@ footer a{color:var(--text-2)}
             <div class="meter-row"><span>EU-népesség</span><b class="mono" id="popApproved">≈ 28,6%</b></div>
             <div class="bar"><div class="fill" id="popFill" style="width:28.6%"></div><div class="mark" style="left:65%" data-l="65% kell"></div></div>
           </div>
-          <p style="color:var(--muted);font-size:.82rem;margin:18px 0 0">A nemzeti elismerések nem „szavazatok”, de jól mutatják, mekkora a támogatói tábor egy EU-szintű döntéshez.</p>
+          <p style="color:var(--muted);font-size:.82rem;margin:18px 0 0">A számláló a nemzeti elismeréseket mutatja. A december 15-i EU-s igen után ezekre nem lesz szükség: a Bizottság januári határozatával a jóváhagyás mind a 27 tagállamra kiterjed.</p>
         </div>
         <div class="card">
           <h4>Engedélyezések sorrendje</h4>
@@ -954,10 +1045,10 @@ footer a{color:var(--text-2)}
     </div>
 
     <div class="grid g2 reveal" style="margin-top:clamp(28px,4vh,44px)">
-      <div class="card"><span class="tag blue">Igennel szavaz · dec. 4.</span><h4>Franciaország</h4><p><strong>Nagy fordulat:</strong> Philippe Tabarot közlekedési miniszter december 4-én bejelentette, hogy Franciaország a <strong>december 15-i</strong> európai szavazáson a Tesla vezetéstámogató rendszerének bevezetése mellett szavaz. Az indoklás: a minisztérium műszaki szolgálatainak közúti tesztjei, a Tesla által a francia kérésre végrehajtott fejlesztések és a rendszerre vállalt garanciák. „A vezetéstámogatás nem jelent önvezetést” – a vezetőnek továbbra is mindig figyelnie kell. Júliusban Franciaország még elutasította (gyorshajtás, figyelem városi forgalomban). Kedvező EU-s döntés esetén a Tesla Franciaországban is bevezetheti a rendszert. Franciaország az EU népességének kb. <strong>15,2%</strong>-a.</p></div>
-      <div class="card"><span class="tag red">Ellenvetés</span><h4>Svédország</h4><p>A sebességhatár feletti beállítható eltérés kikapcsolását kéri, és a téli körülmények miatt aggódik. A <code>2026.39.100</code>-as szoftver a kérésének részben elébe megy: legfeljebb 10% eltérés, ami minden út után 0%-ra áll vissza. Nyilvános szavazási szándékot még nem jelentett be. Svédország az EU népességének csak kb. 2,4%-a, így egyedül nem tudja megállítani a döntést.</p></div>
-      <div class="card"><span class="tag blue">Feltételesen támogatja</span><h4>Németország – most ő a kulcs</h4><p>A német közlekedési minisztérium (BMV) október 6-i közleménye szerint szeptemberben megállapodtak a Teslával: a rendszer legfeljebb <strong>10%-kal</strong> lépheti túl a sebességhatárt (eddig akár 50%), és a Tesla felajánlotta, hogy átnevezi <strong>„Tesla Assisted Driving”</strong>-ra – ami októberben meg is történt. A <code>2026.39.100</code>-as szoftver (november) mindkét feltételt az autókba is eljuttatja: TAD-név a kijelzőn, max. 10% eltérés, és minden út után 0%-ra visszaálló beállítás. Németország ezzel jelezte, hogy az EU-s eljárást „konstruktívan támogatja”. Formális szavazási ígéret még nincs. Németország az EU népességének kb. 18,6%-a – Franciaország igenje után <strong>ő a döntő szavazat</strong>: nélküle az igen oldal nem éri el a 65%-ot.</p></div>
-      <div class="card"><span class="tag blue">Engedélyezte · nov. 20.</span><h4>Olaszország</h4><p>A Tesla Europe november 20-i bejelentése szerint („Mamma, butta la pasta”) Olaszország jóváhagyta a rendszert, a bevezetés hamarosan indul. Ez az első nagy tagállam a körben: az EU népességének kb. 13%-a, így az engedélyező országok aránya egy csapásra kb. 15,5%-ról <strong>28,6%</strong>-ra ugrott – és a decemberi szavazáson is valószínűleg az igen oldalt erősíti.</p></div>
+      <div class="card"><span class="tag blue">Igennel szavazott · dec. 15.</span><h4>Franciaország</h4><p><strong>Nagy fordulat:</strong> Philippe Tabarot közlekedési miniszter december 4-én bejelentette, hogy Franciaország a <strong>december 15-i</strong> európai szavazáson a Tesla vezetéstámogató rendszerének bevezetése mellett szavaz. Az indoklás: a minisztérium műszaki szolgálatainak közúti tesztjei, a Tesla által a francia kérésre végrehajtott fejlesztések és a rendszerre vállalt garanciák. „A vezetéstámogatás nem jelent önvezetést” – a vezetőnek továbbra is mindig figyelnie kell. Júliusban Franciaország még elutasította (gyorshajtás, figyelem városi forgalomban). A december 15-i kedvező EU-s döntés után a Tesla a Bizottság januári határozatát követően Franciaországban is bevezetheti a rendszert. Franciaország az EU népességének kb. <strong>15,2%</strong>-a.</p></div>
+      <div class="card"><span class="tag red">Korábbi ellenvetés</span><h4>Svédország</h4><p>A sebességhatár feletti beállítható eltérés kikapcsolását kéri, és a téli körülmények miatt aggódik. A <code>2026.39.100</code>-as szoftver a kérésének részben elébe megy: legfeljebb 10% eltérés, ami minden út után 0%-ra áll vissza. A december 15-i szavazáson az Európai Bizottság szerint egyetlen tagállam sem szavazott nemmel – így Svédország sem.</p></div>
+      <div class="card"><span class="tag blue">Nem szavazott ellene · dec. 15.</span><h4>Németország – a kulcsszereplő</h4><p>A német közlekedési minisztérium (BMV) október 6-i közleménye szerint szeptemberben megállapodtak a Teslával: a rendszer legfeljebb <strong>10%-kal</strong> lépheti túl a sebességhatárt (eddig akár 50%), és a Tesla felajánlotta, hogy átnevezi <strong>„Tesla Assisted Driving”</strong>-ra – ami októberben meg is történt. A <code>2026.39.100</code>-as szoftver (november) mindkét feltételt az autókba is eljuttatja: TAD-név a kijelzőn, max. 10% eltérés, és minden út után 0%-ra visszaálló beállítás. Németország ezzel jelezte, hogy az EU-s eljárást „konstruktívan támogatja”. Németország az EU népességének kb. 18,6%-a – Franciaország igenje után <strong>ő volt a döntő szavazat</strong>: nélküle az igen oldal nem érhette volna el a 65%-ot. A december 15-i szavazáson a Bizottság szerint egyetlen tagállam sem voksolt nemmel, és a javaslat átment.</p></div>
+      <div class="card"><span class="tag blue">Engedélyezte · nov. 20.</span><h4>Olaszország</h4><p>A Tesla Europe november 20-i bejelentése szerint („Mamma, butta la pasta”) Olaszország jóváhagyta a rendszert, a bevezetés hamarosan indul. Ez az első nagy tagállam a körben: az EU népességének kb. 13%-a, így az engedélyező országok aránya egy csapásra kb. 15,5%-ról <strong>28,6%</strong>-ra ugrott – és a december 15-i szavazáson is az igen oldalt erősítette.</p></div>
       <div class="card"><span class="tag">Vizsgálja</span><h4>Spanyolország</h4><p>Nem ismerte el a holland jóváhagyást, és nyilvános álláspontot sem tett közzé; a Tesla egyeztet a hatósággal. Olaszország döntése után ő maradt a legnagyobb „vizsgálja” státuszú ország – az EU népességének kb. 11%-a. Franciaország és Németország igenje esetén egymaga is átlendítheti az igen oldalt a 65%-on.</p></div>
       <div class="card"><span class="tag blue">Hatósági tesztet indít</span><h4>Magyarország</h4><p><strong>Fordulat november 15-én:</strong> Tanács Zoltán tudományos és technológiai miniszter bejelentette, hogy a kormány – az uniós döntéstől függetlenül – hatósági tesztprogramot indít a Tesla FSD-re (Európában TAD): azt vizsgálják, hogy a szoftver biztonságosan és a magyar KRESZ szerint tud-e közlekedni. A döntés Vitézy Dávid közlekedési miniszterrel és a tárca szakembereivel folytatott egyeztetés után született; a vizsgálat kezdő időpontját még nem közölték. Nyáron a kormány még azt mondta, megvárja az uniós szavazást. A Tesla Owners Club Hungary szeptember 22-én nyílt levélben kérte a hazai engedélyezést.</p></div>
     </div>
@@ -972,7 +1063,7 @@ footer a{color:var(--text-2)}
     <div class="sec-head reveal">
       <div class="num">06 · Menetrend</div>
       <h2>Mi várható a közeljövőben?</h2>
-      <p>Az EU-szintű döntést a <strong>Gépjárművekkel Foglalkozó Műszaki Bizottság</strong> (TCMV) hozza meg, ahol mind a 27 tagállam képviselteti magát. Ha támogatják, az Európai Bizottság végrehajtási jogi aktusban engedélyezi, hogy az RDW EU-szerte érvényes típusjóváhagyást adjon ki.</p>
+      <p>Az EU-szintű döntést a <strong>Gépjárművekkel Foglalkozó Műszaki Bizottság</strong> (TCMV) hozza meg, ahol mind a 27 tagállam képviselteti magát. <strong>December 15-én támogatták</strong> – most az Európai Bizottság határozatban engedélyezi, hogy az RDW EU-szerte érvényes típusjóváhagyást adjon ki. Az alábbi januári lépések várható, nem hivatalos ütemezések.</p>
     </div>
     <div class="tl reveal">
       <div class="tl-item hl"><div class="tl-date">2026. április 10.</div><h4>Holland ideiglenes jóváhagyás (39. cikk)</h4><p>Az RDW benyújtja a kérelmet a Bizottsághoz, hogy a jóváhagyás EU-szerte érvényes lehessen.</p></div>
@@ -990,8 +1081,12 @@ footer a{color:var(--text-2)}
       <div class="tl-item hl"><div class="tl-date">2026. november 20. – mérföldkő</div><h4>Olaszország a tizenkettedik: jóváhagyta a TAD-ot</h4><p>„Mamma, butta la pasta” – a Tesla Europe bejelentése szerint Olaszország is engedélyezte a rendszert, a bevezetés „hamarosan indul”. Ez az <strong>első nagy tagállam</strong> a körben: így már <strong>12 ország</strong>, az EU népességének kb. <strong>28,6%</strong>-a engedélyezte (Finnország után még csak kb. 15,5% volt). A december 1-jei TCMV-ülés előtt ez az eddigi legerősebb jelzés: az egyik leggyakrabban emlegetett lehetséges blokkoló ország most az igen oldal felé mozdult.</p></div>
       <div class="tl-item hl"><div class="tl-date">2026. december 1.</div><h4>Az ülés átkerült december 15-re</h4><p>A december 1-jére tervezett TCMV-ülés, ahol a Tesla rendszere szóba kerülhetett volna, az Európai Bizottság szóvivője szerint (Reuters) <strong>december 15-re</strong> csúszott. December 1-jén így nem volt szavazás.</p></div>
       <div class="tl-item hl"><div class="tl-date">2026. december 4. – mérföldkő</div><h4>Franciaország bejelenti: igennel szavaz</h4><p>Philippe Tabarot közlekedési miniszter az X-en közölte: a minisztérium műszaki szolgálatainak közúti tesztjei, a Tesla által a francia kérésre végrehajtott fejlesztések és a rendszerre vállalt garanciák nyomán Franciaország a <strong>december 15-i</strong> európai szavazáson a bevezetés mellett szavaz. Ez teljes fordulat a júliusi elutasításhoz képest – és a legnagyobb lépés eddig a 65%-os népességi küszöb felé: a 12 engedélyező ország + Franciaország már kb. <strong>43,9%</strong>, Németországgal együtt kb. <strong>62,4%</strong>.</p></div>
-      <div class="tl-item now"><div class="tl-date">2026. december 7.</div><h4>Indul a TAD v14.3.13 Európában</h4><p>A <code>2026.45.3.1</code>-es szoftverrel az EU-s ág a 14.2.2.x-ről a <strong>v14.3.13</strong>-ra lép: a Tesla szerint 20%-kal gyorsabb reakcióidő, az észak-amerikai vezetési fejlesztések nagy része, és új beavatkozási statisztikák. Több észak-amerikai funkció (pl. parkolási opciók, jobb tekintetkövetés, a gyorsabb Summon) kimarad. A korai visszajelzések szerint a sebességtartás is normalizálódott. Ha december 15-én átmegy a szavazás, ez a verzió még az év vége előtt sokkal több európai autóhoz eljuthat.</p></div>
-      <div class="tl-item future"><div class="tl-date">2026. december 15.</div><h4>TCMV-ülés – a várható szavazás</h4><p>Az ülés napirendjén a TAD <strong>„lehetséges szavazással”</strong> szerepel, és a Bizottság szerint a határozattervezetről valószínűleg decemberben szavaznak – de az előző két ülésen sem került sor szavazásra. Ha szavaznak és Németország is igennel voksol, nagyon jó esély van az EU-szintű jóváhagyásra (lásd az esélylatolgatást a szavazás résznél); csúszás esetén 2027 eleje is lehet. Musk a múlt heti részvényesi közgyűlésen azt mondta, még ebben a hónapban várja az EU-s jóváhagyást.</p></div>
+      <div class="tl-item hl"><div class="tl-date">2026. december 7.</div><h4>Indul a TAD v14.3.13 Európában</h4><p>A <code>2026.45.3.1</code>-es szoftverrel az EU-s ág a 14.2.2.x-ről a <strong>v14.3.13</strong>-ra lép: a Tesla szerint 20%-kal gyorsabb reakcióidő, az észak-amerikai vezetési fejlesztések nagy része, és új beavatkozási statisztikák. Több észak-amerikai funkció (pl. parkolási opciók, jobb tekintetkövetés, a gyorsabb Summon) kimarad. A korai visszajelzések szerint a sebességtartás is normalizálódott. A december 15-i EU-s igen után ez a verzió – a januári bizottsági határozat és közzététel után – sokkal több európai autóhoz eljuthat.</p></div>
+      <div class="tl-item now"><div class="tl-date">2026. december 15. – megszavazva</div><h4>A TCMV jóváhagyta a TAD-ot – egyetlen nemszavazat nélkül</h4><p>„Az uniós országok megszavazták az Assisted Driving engedélyezését az egész kontinensen” – jelentette be a Tesla Europe. Az Európai Bizottság szerint <strong>egyetlen tagállam sem szavazott ellene</strong>, így a minősített többség (legalább 15 ország és az EU népességének 65%-a) bőven megvolt. A szavazás többször csúszott (októberről december 1-jére, majd 15-re); a 12 nemzeti elismerés után most mind a 27 tagállamra kiterjed a döntés.</p></div>
+      <div class="tl-item future"><div class="tl-date">2026. december 16–23. (várható)</div><h4>Jogi-nyelvi ellenőrzés és fordítás</h4><p>A Bizottság véglegesíti a határozatot, és elindítja mind a 24 hivatalos uniós nyelvre történő fordítását. Az ünnepek előtt a jóváhagyási lánc már lassul.</p></div>
+      <div class="tl-item future"><div class="tl-date">2026. dec. 24. – 2027. jan. 3.</div><h4>Brüsszeli téli szünet</h4><p>Az uniós intézmények karácsonyi és újévi munkaszüneti időszaka: formális bizottsági határozathozatal és Hivatalos Lap-megjelenés ilyenkor jellemzően nincs.</p></div>
+      <div class="tl-item future"><div class="tl-date">2027. január (várható)</div><h4>A Bizottság formálisan elfogadja a határozatot</h4><p>A Bizottság szóvivője szerint a határozatot, amely felhatalmazza Hollandiát az EU-típusjóváhagyás kiadására, <strong>januárban</strong> fogadják el; egy uniós tisztviselő szerint legkésőbb január végéig. Ha a belső aláírási kör még december 23-ig lezárul, ez január első hetében is megtörténhet – reálisabb a január második–harmadik hete.</p></div>
+      <div class="tl-item future"><div class="tl-date">2027. január közepe–vége (várható)</div><h4>Végleges RDW-jóváhagyás és OTA-aktiválás</h4><p>Az RDW a 2026. áprilisi ideiglenes engedélyt végleges EU-típusjóváhagyássá alakítja, a Tesla pedig – a „kész” szoftverrel – megkezdi a bevezetést az eddig kimaradt 15 tagállamban, köztük <strong>Magyarországon</strong> is. Az élesítés várhatóan fokozatosan, tételenként érkezik.</p></div>
       <div class="tl-item future"><div class="tl-date">2027 eleje (várható)</div><h4>UN R171 „02-es sorozat”</h4><p>Az ENSZ-EGB vezetéstámogató-szabályának bővítése (városi utak, kéz nélküli működés) várhatóan 2027 januárjában lép hatályba – ez hosszabb távon a kivételi eljárás nélküli, „normál” jóváhagyási utat nyithatja meg.</p></div>
     </div>
   </div>
@@ -1001,9 +1096,9 @@ footer a{color:var(--text-2)}
 <section class="block" id="szavazas">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="num">07 · December 15-i szavazás</div>
+      <div class="num">07 · December 15-i szavazás – megszavazva</div>
       <h2>Hogyan működik a szavazás – és mi lehet a vége?</h2>
-      <p>A TCMV-ben nem egyszerű többség dönt, hanem <strong>minősített többség</strong>: egyszerre kell elég országnak és elég népességnek egyetértenie. Ezért számít annyira Németország, Franciaország és Spanyolország. Olaszország jóváhagyása és Franciaország december 4-i igen-bejelentése után <strong>Németország a legnagyobb kérdőjel</strong>.</p>
+      <p>A TCMV-ben nem egyszerű többség dönt, hanem <strong>minősített többség</strong>: egyszerre kell elég országnak és elég népességnek egyetértenie. Ezért számít annyira Németország, Franciaország és Spanyolország. Olaszország jóváhagyása és Franciaország december 4-i igen-bejelentése után Németország volt a legnagyobb kérdőjel. <strong>December 15-én a javaslat átment: az <span class="tag green" style="vertical-align:middle">A</span> forgatókönyv valósult meg.</strong></p>
     </div>
 
     <div class="rules reveal">
@@ -1013,12 +1108,12 @@ footer a{color:var(--text-2)}
       <div class="rule"><div class="big">= „nem”</div><p>A tartózkodás a gyakorlatban nem segíti az igen oldalt: a küszöböket az összes tagállamhoz mérik.</p></div>
     </div>
 
-    <div class="note reveal" style="margin-bottom:clamp(28px,4vh,44px)"><p><strong>Esélylatolgatás – megvan a 65%? (2026. dec. 8.)</strong> A 12 engedélyező ország (≈28,6%) + Franciaország (≈15,2%, dec. 4-én bejelentette az igent) = <strong>13 ország, ≈43,9%</strong>. Ha Németország (≈18,6%) is igennel szavaz: <strong>14 ország, ≈62,4%</strong> – ekkor már csak <strong>1 ország és ≈2,6 százalékpont</strong> hiányzik. Ezt egyedül hozza Spanyolország (→ ≈73,4%), Lengyelország (→ ≈70,6%) vagy Románia (→ ≈66,7%), de két kisebb ország is elég (pl. Magyarország + Görögország). Németország nélkül viszont a 65% gyakorlatilag elérhetetlen: a maradék 13 ország együtt is csak ≈37,6%. <strong>Saját becslés:</strong> ha december 15-én szavaznak és Németország igennel voksol, az elfogadás nagyon valószínű (≈90%); a szavazás esetleges elhalasztását is beleszámolva <strong>≈70–80%</strong> esély van a decemberi EU-s jóváhagyásra (korábban ≈60–70%). Az emelés oka: a TAD már „lehetséges szavazással” szerepel a napirenden, a Bizottság szerint decemberben valószínű a szavazás, és Musk is még ebben a hónapban várja a jóváhagyást. A december 15-i napirenden a TAD „lehetséges szavazással” szerepel, Musk pedig még ebben a hónapban várja a jóváhagyást. Nem hivatalos előrejelzés – próbáld ki lent a szimulátorban (<em>+ DE igen</em>, majd <em>+ DE, ES igen</em>, <em>+ DE, RO igen</em> vagy <em>+ DE, HU, GR igen</em>).</p></div>
+    <div class="note reveal" style="margin-bottom:clamp(28px,4vh,44px)"><p><strong>Az eredmény (2026. dec. 15.):</strong> a TCMV <strong>megszavazta</strong> a Tesla Assisted Driving EU-szintű jóváhagyását, és az Európai Bizottság szerint <strong>egyetlen tagállam sem szavazott nemmel</strong>. Korábbi becslésünk ≈70–80% volt a decemberi döntésre. A Bizottság januárban fogadja el a határozatot, amellyel az RDW mind a 27 tagállamra érvényes típusjóváhagyást adhat; a Tesla szerint a szoftver kész, a bevezetés a közzététel után indul. A tagállamonkénti szavazatokat (igen / tartózkodás) a Bizottság nem részletezte – lent a szimulátorban továbbra is kipróbálhatod, milyen összetételek vitték volna át.</p></div>
 
     <div class="scen reveal">
       <div class="sc a">
         <div class="vote" aria-hidden="true"></div>
-        <span class="tag green">A</span>
+        <span class="tag green">A · ez történt dec. 15-én</span>
         <h4>A többség megszavazza</h4>
         <div class="legal">Minősített többség az igen oldalon → pozitív vélemény</div>
         <p>Az Európai Bizottság elfogadja a végrehajtási jogi aktust, az RDW pedig kiadhatja az EU-szerte érvényes típusjóváhagyást. Nem kell többé országonkénti elismerés.</p>
@@ -1059,7 +1154,7 @@ footer a{color:var(--text-2)}
       <div class="sim-top">
         <h4>Próbáld ki: szavazásszimulátor</h4>
         <div class="presets">
-          <button class="chip" data-preset="now">Mai állás (12 + FR igen)</button>
+          <button class="chip" data-preset="now">Dec. 15. előtti állás (12 + FR igen)</button>
           <button class="chip" data-preset="de">+ DE igen</button>
           <button class="chip" data-preset="big3">+ DE, ES igen</button>
           <button class="chip" data-preset="ro">+ DE, RO igen</button>
@@ -1102,13 +1197,13 @@ footer a{color:var(--text-2)}
       <details><summary>Ha Hollandiában engedélyezett, miért nem használhatom ott a magyar autómmal?</summary><div class="ans"><p>Mert a jogosultság az autóhoz kötött, nem a tartózkodási helyhez: HW4 kell, az autónak engedélyező országban kellett először forgalomba kerülnie, és az FSD-szoftverágon kell lennie. Egy magyar forgalomba helyezésű autó a sima ágon van.</p></div></details>
       <details><summary>HW3-as autóm van. Lesz rá valami?</summary><div class="ans"><p>Az európai jóváhagyás a HW4-re szól. Más piacokon 2026 nyarán megjelent egy „V14 Lite” HW3-ra, de Európában ez nincs jóváhagyva, és nincs bejelentett terv rá.</p></div></details>
       <details><summary>Mi történik, ha FSD-vel átmegyek egy nem engedélyező országba?</summary><div class="ans"><p>A rendszer előre jelez, majd a határnál visszaadja az irányítást a vezetőnek. Onnan az autó Autopilot-szintű funkciókkal megy tovább.</p></div></details>
-      <details><summary>Miért nem szavaztak még? Mikor lesz a szavazás?</summary><div class="ans"><p>Az október 6-i TCMV-ülés napirendjén csak a „megbeszélés folytatása” szerepelt, szavazás nem volt; a december 1-jére tervezett ülést pedig a Bizottság <strong>december 15-re</strong> tette át. A tagállamok – főleg Németország, Franciaország és Svédország – kérdéseket tisztáztak (sebességeltérés, figyelemfigyelés, városi forgalom). Franciaország december 4-én bejelentette, hogy a december 15-i szavazáson igennel voksol. A december 15-i ülés napirendjén a TAD „lehetséges szavazással” szerepel, és Musk a részvényesi közgyűlésen azt mondta, még ebben a hónapban várja az EU-s jóváhagyást. Közben a Tesla december 7-én elindította Európában a <strong>v14.3.13</strong>-at, amely egy sikeres szavazás után az év vége előtt sokkal több autóhoz eljuthat.</p></div></details>
-      <details><summary>Mekkora esély van rá, hogy december 15-én átmegy?</summary><div class="ans"><p>A számok most kedvezőek. A 12 engedélyező ország + Franciaország az EU népességének kb. 43,9%-a; ha <strong>Németország</strong> is igennel szavaz (a két feltételét a Tesla már teljesítette), az 14 ország és kb. 62,4%. Ekkor már csak <strong>egy 15. ország és kb. 2,6 százalékpont</strong> hiányzik – ezt Spanyolország, Lengyelország vagy Románia egyedül is hozza, de két kisebb ország (pl. Magyarország és Görögország) is elég. Saját becslésünk: ha a szavazást megtartják és Németország igennel szavaz, az elfogadás <strong>nagyon valószínű (kb. 90%)</strong>. A fő bizonytalanság az, hogy egyáltalán szavaznak-e december 15-én (a napirenden a TAD „lehetséges szavazással” szerepel) – ezt is beleszámolva kb. <strong>70–80%</strong> esélyt látunk az idei döntésre (korábban 60–70%: a napirendi pont és a Bizottság decemberi szavazásra utaló jelzése óta valószínűbb, hogy tényleg szavaznak). Németország formális igenje azonban továbbra is hiányzik. Ez nem hivatalos előrejelzés.</p></div></details>
+      <details><summary>Megszavazták? Mit döntöttek december 15-én?</summary><div class="ans"><p><strong>Igen.</strong> A TCMV december 15-én megszavazta a Tesla Assisted Driving EU-szintű jóváhagyását; az Európai Bizottság szerint egyetlen tagállam sem szavazott ellene. Korábban a szavazás többször csúszott (az október 6-i ülésen csak megbeszélés volt, a december 1-jére tervezett ülést pedig 15-re tették át). Most a Bizottság <strong>januárban</strong> formálisan elfogadja a határozatot, amely felhatalmazza Hollandiát az EU-szerte érvényes típusjóváhagyás kiadására.</p></div></details>
+      <details><summary>Mikor indulhat Magyarországon?</summary><div class="ans"><p>A Tesla szerint „a szoftver kész”, és a bevezetés a jóváhagyás közzététele után indul. A Bizottság januárban fogadja el a határozatot (egy uniós tisztviselő szerint legkésőbb január végéig), utána az RDW kiadja a végleges EU-típusjóváhagyást, és indulhat az OTA-aktiválás. A brüsszeli téli szünet (dec. 24. – jan. 3.) miatt reálisan <strong>január közepe–vége</strong> várható; a Tesla jellemzően fokozatosan, tételenként élesít, így autónként pár nap–hét eltérés is lehet. A feltételek változatlanok: HW4 és TAD-előfizetés vagy licenc.</p></div></details>
       <details><summary>Magyarország miért nem engedélyezi külön, mint Olaszország, Szlovákia vagy Finnország?</summary><div class="ans"><p>A Közlekedési és Beruházási Minisztérium 2026 júliusában még azt közölte, hogy nem ad egyedi engedélyt, és az uniós eljárást követi. <strong>November 15-én ez megváltozott:</strong> Tanács Zoltán tudományos és technológiai miniszter bejelentette, hogy a kormány az uniós döntéstől függetlenül hatósági tesztprogramot indít, amely azt vizsgálja, hogy a rendszer biztonságosan és a magyar KRESZ szerint tud-e közlekedni. Ez még nem engedély, és a vizsgálat kezdő időpontját sem közölték – de ha sikeres, Magyarország is elismerheti a holland jóváhagyást, ahogy a 12 elismerő ország tette.</p></div></details>
       <details><summary>Átnevezték az FSD-t?</summary><div class="ans"><p>Igen. 2026 októberétől Európában a rendszer neve <strong>Tesla Assisted Driving (TAD)</strong> – ezt a német közlekedési minisztérium kérte, mert a „Full Self-Driving” név azt sugallja, hogy az autó magától vezet. A rendszer ugyanaz: 2. szintű, felügyelt vezetéstámogató, a felelősség továbbra is a vezetőé, és a feltételek (HW4, első forgalomba helyezés engedélyező országban, európai szoftverág) sem változtak. A <code>2026.39.100</code>-as szoftverrel (FSD 14.2.2.7) az autók kijelzőjén és menüiben is TAD szerepel. Az oldalon a könnyebb érthetőség kedvéért az FSD nevet is használjuk.</p></div></details>
       <details><summary>Mi az új a TAD v14.3.13-ban, és mi maradt ki belőle?</summary><div class="ans"><p>A december 7-én induló <code>2026.45.3.1</code>-es szoftverrel az európai ág a 14.2.2.x-ről a <strong>v14.3.13</strong>-ra lép, és megkapja az észak-amerikai vezetési fejlesztések nagy részét: a Tesla szerint <strong>20%-kal gyorsabb reakcióidő</strong>, jobb viselkedés megkülönböztető jelzésű járműveknél, iskolabuszoknál, kisállatoknál, bonyolult lámpáknál és belógó tárgyaknál. Újdonság Európában, hogy átvétel után megadható a <strong>beavatkozás oka</strong>, és látszik a beavatkozás nélkül megtett táv, illetve a leghosszabb sorozat.</p><p><strong>Kimaradt</strong> többek között a parkolóhely-választás és a parkolási opciók érkezéskor, a jobb tekintetkövetés, a rendszerhibákból kiiktatás nélküli helyreállás és a gyorsabb Summon. Ennek oka lehet a helyi szabályozás, vagy hogy egyes funkciók még nem állnak készen az európai utakra. A korai tapasztalatok szerint a sebességtartás is rendbe jött: a korábbi buildek gyakran a határ alatt haladtak, most egy felugró ablak kínálja a helyzetfüggő max. sebességet, ami minden új sebességkorlátnál visszaáll.</p></div></details>
-      <details><summary>Mikor kapom meg a v14.3.13-at?</summary><div class="ans"><p>Csak akkor, ha az autód az EU-s TAD-ágon van, vagyis HW4-es, a 12 engedélyező ország egyikében helyezték először forgalomba, és van TAD-előfizetésed vagy licenced. A kiadás a szokásos módon fokozatosan, tételenként érkezik, így pár nap–hét eltérés is lehet. Ha az autód a sima ágon van (pl. magyar forgalomba helyezésű), ezt a verziót nem kapja meg. Ha december 15-én az EU-szintű jóváhagyás átmegy, a v14.3.13 az év vége előtt sokkal több európai autóhoz eljuthat.</p></div></details>
-      <details><summary>Ha decemberben elfogadják, másnap már mehet?</summary><div class="ans"><p>Nem feltétlenül. A szavazás után a Bizottságnak el kell fogadnia a végrehajtási aktust, az RDW-nek ki kell adnia az EU-s jóváhagyást, a Teslának pedig országonként kell élesítenie. Ez jellemzően hetekben–hónapokban mérhető.</p></div></details>
+      <details><summary>Mikor kapom meg a v14.3.13-at?</summary><div class="ans"><p>Csak akkor, ha az autód az EU-s TAD-ágon van, vagyis HW4-es, a 12 engedélyező ország egyikében helyezték először forgalomba, és van TAD-előfizetésed vagy licenced. A kiadás a szokásos módon fokozatosan, tételenként érkezik, így pár nap–hét eltérés is lehet. Ha az autód a sima ágon van (pl. magyar forgalomba helyezésű), ezt a verziót nem kapja meg. A december 15-i EU-s igen után – a Bizottság januári határozatát és a közzétételt követően – a magyar forgalomba helyezésű HW4-es autók is átkerülhetnek a TAD-ágra.</p></div></details>
+      <details><summary>Ha decemberben megszavazták, miért nem mehet már másnap?</summary><div class="ans"><p>Mert a szavazás csak a bizottsági vélemény. Utána a Bizottságnak formálisan el kell fogadnia a határozatot (ez januárban várható), az RDW-nek ki kell adnia az EU-szerte érvényes jóváhagyást, a Teslának pedig élesítenie kell. A Tesla Europe szerint „a bevezetés az Európai Bizottság általi közzététel után indul – a szoftver kész”.</p></div></details>
     </div>
   </div>
 </section>
@@ -1162,6 +1257,8 @@ footer a{color:var(--text-2)}
       <li><a href="https://www.finanznachrichten.de/nachrichten-2026-10/69763600-bilger-fuer-zulassung-von-tesla-assistenzsystem-016.htm" target="_blank" rel="noopener">dpa-AFX – Bilger für Zulassung von Tesla-Assistenzsystem (2026.10.06.)</a></li>
       <li><a href="https://www.heise.de/news/Tesla-FSD-Verkehrsminister-Bilger-fordert-EU-Zulassung-des-Assistenzsystems-11477343.html" target="_blank" rel="noopener">heise – Verkehrsminister will notfalls deutschen Sonderweg prüfen (2026.10.06.)</a></li>
       <li><a href="https://teslanorth.com/2026/09/29/tesla-fsd-croatia-approval/" target="_blank" rel="noopener">Tesla North – Croatia approves FSD Supervised (2026.09.29.)</a></li>
+      <li><a href="https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january" target="_blank" rel="noopener">Not a Tesla App – Tesla FSD Approved Across the EU, Rollout Starts in January (2026.12.15.)</a></li>
+      <li><a href="https://villanyautosok.hu/2026/12/15/onvezetes-egesz-europaban-engedelyeztek-a-tesla-vezetestamogatojanak-hasznalatat/" target="_blank" rel="noopener">Villanyautósok – Önvezetés egész Európában: engedélyezték a Tesla vezetéstámogatóját (2026.12.15.)</a></li>
     </ol>
     <div class="disclaimer">
       Független, nem hivatalos összefoglaló, a Tesla, Inc.-hez nem kapcsolódik. A Tesla, Autopilot, Full Self-Driving és Tesla Assisted Driving a Tesla, Inc. védjegyei. Az információk a 2026. december 5-i állapotot tükrözik, nyilvános sajtó- és hatósági forrásokon alapulnak; a jogi leírás tájékoztató jellegű, nem jogi tanácsadás. A népességadatok kerekítettek.
@@ -1212,15 +1309,53 @@ footer a{color:var(--text-2)}
         bubble=document.getElementById('bavBubble'),kL=document.getElementById('koppL'),kR=document.getElementById('koppR'),btn=document.getElementById('replayBtn');
     if(!top||!word||!man||!man.animate)return;
     var nails=sign.querySelectorAll('.nail');
+    var banner=document.getElementById('voteBanner'),bPins=banner.querySelectorAll('.pin'),lights=document.getElementById('xLights'),
+        santa=document.getElementById('santa'),sBob=document.getElementById('sBob'),sLegL=document.getElementById('sLegL'),sLegR=document.getElementById('sLegR'),
+        sArmL=document.getElementById('sArmL'),sArmR=document.getElementById('sArmR'),sBubble=document.getElementById('santaBubble'),
+        kling=document.getElementById('kling'),bMug=document.getElementById('bMug'),sMug=document.getElementById('sMug');
+    // karácsonyi fényfüzér
+    (function(){
+      var seg=5,per=5,cols=['#ff3b3b','#ffd23f','#3ddc84','#3fa9ff','#ff7ad9'],d='',html='',k=0;
+      for(var i=0;i<seg;i++){var x0=i*1000/seg,x1=(i+1)*1000/seg;d+=(i?'':'M0 6')+' Q'+((x0+x1)/2)+' 60 '+x1+' 6';
+        for(var j=1;j<=per;j++){var t=j/(per+1),x=x0+(x1-x0)*t,y=6+2*t*(1-t)*54,sl=Math.atan2(54*(1-2*t)*2,(x1-x0))*57.3*.35;
+          html+='<i style="left:'+(x/10)+'%;top:'+(y+2)+'px;--c:'+cols[k%cols.length]+';--d:'+(-(k*0.37)%2.6).toFixed(2)+'s;--pd:'+((k%2)*-0.23).toFixed(2)+'s;transform:rotate('+sl.toFixed(1)+'deg)"></i>';k++}}
+      lights.innerHTML='<svg viewBox="0 0 1000 60" preserveAspectRatio="none"><path d="'+d+'"/></svg>'+html;
+    })();
+    // hóesés
+    var snow=(function(){
+      var cv=document.getElementById('snow'),ctx=cv.getContext&&cv.getContext('2d'),fl=[],raf=0,stopping=false,dpr=1;
+      function mk(){return{x:Math.random()*cv.width,y:-Math.random()*cv.height*0.9-8*dpr,r:(1+Math.random()*2.6)*dpr,v:(0.45+Math.random()*1.1)*dpr,w:Math.random()*6.28,s:0.01+Math.random()*0.025}}
+      function tick(){
+        ctx.clearRect(0,0,cv.width,cv.height);
+        for(var i=fl.length-1;i>=0;i--){var f=fl[i];f.y+=f.v;f.w+=f.s;f.x+=Math.sin(f.w)*0.45*dpr;
+          if(f.y>cv.height+6*dpr){if(stopping){fl.splice(i,1);continue}var n=mk();n.y=-6*dpr;fl[i]=n;f=n}
+          ctx.beginPath();ctx.arc(f.x,f.y,f.r+0.7*dpr,0,6.283);ctx.fillStyle='rgba(110,130,165,.35)';ctx.fill();
+          ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fillStyle='#fff';ctx.fill()}
+        if(stopping&&!fl.length){raf=0;cv.classList.remove('on');return}
+        raf=requestAnimationFrame(tick)}
+      return{
+        start:function(){if(!ctx)return;var r=cv.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);cv.width=r.width*dpr;cv.height=r.height*dpr;
+          stopping=false;fl=[];var n=Math.round(Math.min(150,Math.max(50,r.width/9)));for(var i=0;i<n;i++)fl.push(mk());cv.classList.add('on');if(!raf)tick()},
+        stop:function(){stopping=true},
+        kill:function(){stopping=false;fl=[];if(raf)cancelAnimationFrame(raf);raf=0;if(ctx)ctx.clearRect(0,0,cv.width,cv.height);cv.classList.remove('on')}
+      }})();
+    var snowTimer=0;
     var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var running=false,live=[];
     function A(el,kf,o){var a=el.animate(kf,o);live.push(a);return a}
     function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
     function clearAll(){live.forEach(function(a){try{a.cancel()}catch(e){}});live=[]}
-    function finalState(){sign.classList.add('on');nails.forEach(function(n){n.style.opacity=1})}
+    function finalState(){sign.classList.add('on');nails.forEach(function(n){n.style.opacity=1});banner.classList.add('on');lights.classList.remove('party');lights.classList.add('on')}
+    function resetXmas(){bubble.style.left='';sBubble.style.left='';banner.classList.remove('on');lights.classList.remove('on','party');santa.style.visibility='hidden';clearTimeout(snowTimer);snow.kill()}
+    function abort(){clearAll();man.style.visibility='hidden';santa.style.visibility='hidden';finalState();running=false;btn.disabled=false;top.classList.remove('gag')}
+    function walkLegs(a,b,c){return[A(a,[{transform:'rotate(18deg)'},{transform:'rotate(-18deg)'}],{duration:330,iterations:Infinity,direction:'alternate',easing:'ease-in-out'}),
+      A(b,[{transform:'rotate(-18deg)'},{transform:'rotate(18deg)'}],{duration:330,iterations:Infinity,direction:'alternate',easing:'ease-in-out'}),
+      A(c,[{transform:'translateY(0)'},{transform:'translateY(-4px)'}],{duration:165,iterations:Infinity,direction:'alternate',easing:'ease-in-out'})]}
+    function stopLegs(l){l.forEach(function(a){a.cancel()})}
+    function pop(el,o){return A(el,[{opacity:0,transform:(o||'')+' translateY(6px) scale(.8)'},{opacity:1,transform:(o||'')+' translateY(0) scale(1)'}],{duration:300,fill:'forwards',easing:'ease-out'})}
     async function play(){
       if(running)return;running=true;btn.disabled=true;top.classList.add('gag');
-      clearAll();sign.classList.remove('on');nails.forEach(function(n){n.style.opacity=0});
+      clearAll();resetXmas();sign.classList.remove('on');nails.forEach(function(n){n.style.opacity=0});
       if(reduce){await wait(150);A(sign,[{opacity:0},{opacity:1}],{duration:500,fill:'forwards'});await wait(500);finalState();running=false;btn.disabled=false;top.classList.remove('gag');return}
       // méretezés és pozíció a cím szavához
       var tr=top.getBoundingClientRect(),wr=word.getBoundingClientRect();
@@ -1260,18 +1395,75 @@ footer a{color:var(--text-2)}
       await A(bob,[{transform:'rotate(0)'},{transform:'rotate(-5deg)'},{transform:'rotate(-2deg)'},{transform:'rotate(-5deg)'},{transform:'rotate(0)'}],{duration:1300,easing:'ease-in-out'}).finished;
       await A(armL,[{transform:'rotate(-138deg)'},{transform:'rotate(0deg)'}],{duration:450,easing:'ease-in-out',fill:'forwards'}).finished;
       A(bubble,[{opacity:1},{opacity:0}],{duration:350,fill:'forwards'});
-      // 6) kisétál
+      // ===== 2. felvonás: karácsony =====
+      // 6) hóesés
+      snow.start();
+      await wait(700);
+      tr=top.getBoundingClientRect();
+      var br=banner.getBoundingClientRect();
+      santa.style.width=W+'px';santa.style.height=H+'px';
+      var sy1=(br.top-tr.top)-H*0.46,sx1=(br.right-tr.left)-W*0.13;
+      var maxX=window.innerWidth-tr.left-W-4; if(sx1>maxX)sx1=maxX;
+      var sxIn=window.innerWidth-tr.left+30;
+      // 7) Télapó besétál jobbról
+      santa.style.visibility='visible';
+      var sl=walkLegs(sLegL,sLegR,sBob);
+      var sd=Math.max(1400,Math.min(2800,Math.abs(sxIn-sx1)/(W*2.2)*1000));
+      await A(santa,[{transform:'translate('+sxIn+'px,'+sy1+'px)'},{transform:'translate('+sx1+'px,'+sy1+'px)'}],{duration:sd,easing:'linear',fill:'forwards'}).finished;
+      stopLegs(sl);
+      // 8) kitűzi a bannert
+      await A(sArmL,[{transform:'rotate(0deg)'},{transform:'rotate(40deg)'}],{duration:280,easing:'ease-out',fill:'forwards'}).finished;
+      bPins[1].style.opacity=1;A(bPins[1],[{transform:'scale(2)'},{transform:'scale(1)'}],{duration:260,easing:'ease-out'});
+      await A(banner,[{opacity:1,clipPath:'inset(-12px -12px -12px 100%)'},{opacity:1,clipPath:'inset(-12px -12px -12px 0)'}],{duration:900,easing:'cubic-bezier(.3,.7,.2,1)',fill:'forwards'}).finished;
+      await A(sArmL,[{transform:'rotate(40deg)'},{transform:'rotate(18deg)'},{transform:'rotate(40deg)'}],{duration:320,easing:'ease-in-out',fill:'forwards'}).finished;
+      bPins[0].style.opacity=1;A(bPins[0],[{transform:'scale(2)'},{transform:'scale(1)'}],{duration:260,easing:'ease-out'});
+      A(banner,[{transform:'rotate(0)'},{transform:'rotate(-1.2deg)'},{transform:'rotate(.6deg)'},{transform:'rotate(0)'}],{duration:520,easing:'ease-out'});
+      var sb=pop(sBubble);
+      await A(sArmL,[{transform:'rotate(40deg)'},{transform:'rotate(0deg)'}],{duration:300,easing:'ease-in-out',fill:'forwards'}).finished;
+      await wait(650);
+      A(sBubble,[{opacity:1},{opacity:0}],{duration:250,fill:'forwards'});
+      // 9) odasétál a bajor úrhoz
+      var sx2=tx+W*0.47,sy2=y;
+      sl=walkLegs(sLegL,sLegR,sBob);
+      var sd2=Math.max(900,Math.min(2600,Math.hypot(sx1-sx2,sy1-sy2)/(W*2.2)*1000));
+      await A(santa,[{transform:'translate('+sx1+'px,'+sy1+'px)'},{transform:'translate('+sx2+'px,'+sy2+'px)'}],{duration:sd2,easing:'linear',fill:'forwards'}).finished;
+      stopLegs(sl);
+      // 10) koccintás
+      A(armL,[{transform:'rotate(0deg)'},{transform:'rotate(-108deg)'}],{duration:560,easing:'cubic-bezier(.3,.7,.3,1)',fill:'forwards'});
+      await A(sArmR,[{transform:'rotate(0deg)'},{transform:'rotate(108deg)'}],{duration:560,easing:'cubic-bezier(.3,.7,.3,1)',fill:'forwards'}).finished;
+      A(armL,[{transform:'rotate(-108deg)'},{transform:'rotate(-98deg)'},{transform:'rotate(-108deg)'}],{duration:240,easing:'ease-in-out',fill:'forwards'});
+      await A(sArmR,[{transform:'rotate(108deg)'},{transform:'rotate(98deg)'},{transform:'rotate(108deg)'}],{duration:240,easing:'ease-in-out',fill:'forwards'}).finished;
+      var mr=bMug.getBoundingClientRect(),nr=sMug.getBoundingClientRect();tr=top.getBoundingClientRect();
+      kling.style.left=((mr.left+mr.right+nr.left+nr.right)/4-tr.left)+'px';
+      kling.style.top=(Math.min(mr.top,nr.top)-tr.top-14)+'px';
+      A(kling,[{opacity:0,transform:'translate(-50%,-50%) scale(.4) rotate(-6deg)'},{opacity:1,transform:'translate(-50%,-50%) scale(1.2) rotate(-6deg)',offset:.3},{opacity:0,transform:'translate(-50%,-110%) scale(1) rotate(-6deg)'}],{duration:1100,easing:'ease-out'});
+      lights.classList.add('party');
+      bubble.style.left='-34%';sBubble.style.left='58%';pop(bubble);pop(sBubble);
+      await wait(500);
+      // isznak
+      A(armL,[{transform:'rotate(-108deg)'},{transform:'rotate(-138deg)'}],{duration:450,easing:'ease-in-out',fill:'forwards'});
+      A(sArmR,[{transform:'rotate(108deg)'},{transform:'rotate(138deg)'}],{duration:450,easing:'ease-in-out',fill:'forwards'});
+      A(sBob,[{transform:'rotate(0)'},{transform:'rotate(4deg)'},{transform:'rotate(1deg)'},{transform:'rotate(4deg)'},{transform:'rotate(0)'}],{duration:1500,delay:300,easing:'ease-in-out'});
+      await A(bob,[{transform:'rotate(0)'},{transform:'rotate(-5deg)'},{transform:'rotate(-2deg)'},{transform:'rotate(-5deg)'},{transform:'rotate(0)'}],{duration:1500,delay:300,easing:'ease-in-out'}).finished;
+      A(armL,[{transform:'rotate(-138deg)'},{transform:'rotate(0deg)'}],{duration:450,easing:'ease-in-out',fill:'forwards'});
+      await A(sArmR,[{transform:'rotate(138deg)'},{transform:'rotate(0deg)'}],{duration:450,easing:'ease-in-out',fill:'forwards'}).finished;
+      A(bubble,[{opacity:1},{opacity:0}],{duration:300,fill:'forwards'});A(sBubble,[{opacity:1},{opacity:0}],{duration:300,fill:'forwards'});
+      await wait(900);
+      lights.classList.remove('party');lights.classList.add('on');
+      // 11) együtt kisétálnak balra
       A(flip,[{transform:'scaleX(-1)'},{transform:'scaleX(-1)'}],{duration:1,fill:'forwards'});
-      legA=A(legL,[{transform:'rotate(18deg)'},{transform:'rotate(-18deg)'}],{duration:330,iterations:Infinity,direction:'alternate',easing:'ease-in-out'});
-      legB=A(legR,[{transform:'rotate(-18deg)'},{transform:'rotate(18deg)'}],{duration:330,iterations:Infinity,direction:'alternate',easing:'ease-in-out'});
-      bobA=A(bob,[{transform:'translateY(0)'},{transform:'translateY(-4px)'}],{duration:165,iterations:Infinity,direction:'alternate',easing:'ease-in-out'});
-      await A(man,[{transform:'translateX('+tx+'px)'},{transform:'translateX('+sx+'px)'}],{duration:dur*0.85,easing:'linear',fill:'forwards'}).finished;
-      man.style.visibility='hidden';
+      var gl=walkLegs(legL,legR,bob);sl=walkLegs(sLegL,sLegR,sBob);
+      var outD=dur*0.95,sOut=sx-(sx2-tx)-W*0.3;
+      A(santa,[{transform:'translate('+sx2+'px,'+sy2+'px)'},{transform:'translate('+sOut+'px,'+sy2+'px)'}],{duration:outD,delay:250,easing:'linear',fill:'forwards'});
+      await A(man,[{transform:'translateX('+tx+'px)'},{transform:'translateX('+sx+'px)'}],{duration:outD,easing:'linear',fill:'forwards'}).finished;
+      await wait(300);
+      man.style.visibility='hidden';santa.style.visibility='hidden';
+      snowTimer=setTimeout(function(){snow.stop()},7000);
       clearAll();finalState();running=false;btn.disabled=false;top.classList.remove('gag');
     }
-    function safePlay(){play().catch(function(){clearAll();man.style.visibility='hidden';finalState();running=false;btn.disabled=false;top.classList.remove('gag')})}
+    function safePlay(){play().catch(abort)}
     btn.addEventListener('click',safePlay);
-    var lastW=window.innerWidth;window.addEventListener('resize',function(){if(running&&Math.abs(window.innerWidth-lastW)>40){clearAll();man.style.visibility='hidden';finalState();running=false;btn.disabled=false;top.classList.remove('gag')}lastW=window.innerWidth});
+    var lastW=window.innerWidth;window.addEventListener('resize',function(){if(running&&Math.abs(window.innerWidth-lastW)>40){abort();snow.kill()}lastW=window.innerWidth});
     // automatikus lejátszás egyszer, betöltés után
     setTimeout(safePlay, reduce?0:900);
   })();
@@ -1322,6 +1514,7 @@ footer a{color:var(--text-2)}
       '<div class="cname">'+d.n+'</div>'+
       (APPROVED[c]?'<div style="color:var(--text-strong);font-weight:500;margin-bottom:6px">Elismerés: '+APPROVED[c]+'</div>':'')+
       '<div class="hint" style="color:var(--text-2)">'+(NOTES[c]||'Nincs nyilvános információ önálló engedélyezési lépésről.')+'</div>'+
+      (APPROVED[c]?'':'<div class="hint" style="margin-top:10px;color:var(--text-2)">🎄 <b>EU-s igen dec. 15.:</b> a Bizottság januári határozata után itt is indulhat a bevezetés.</div>')+
       '<div class="hint" style="margin-top:10px">Népesség: ≈ '+fmt(d.p)+' millió · az EU '+fmt(d.p/TOTAL*100)+'%-a</div>';
   }
   function select(c){

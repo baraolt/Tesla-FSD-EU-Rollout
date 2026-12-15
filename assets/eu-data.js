@@ -16,7 +16,7 @@ window.FSD_EU = (function () {
 
   // Engedélyező országok és az elismerés dátuma (sorrendben)
   var approved = {NL:'2026. ápr. 10.',LT:'2026. máj. 20.',EE:'2026. máj. 29.',DK:'2026. jún. 9.',BE:'2026. jún. 10.',SI:'2026. szept. 7.',CZ:'2026. szept. 21.',HR:'2026. szept. 29.',SK:'2026. okt. 16.',LV:'2026. okt. 26.',FI:'2026. nov. 11.',IT:'2026. nov. 20.'};
-  var support = ['DE','FR'];   // nyilvánosan támogatja az EU-s jóváhagyást (FR: dec. 4-én bejelentette, hogy igennel szavaz)
+  var support = ['DE','FR'];   // nyilvánosan támogatta az EU-s jóváhagyást (FR: dec. 4-én bejelentette, hogy igennel szavaz). A TCMV dec. 15-én megszavazta, nemszavazat nélkül.
   var objection = ['SE'];
   var review = ['ES','IE','GR','HU'];
 
@@ -29,9 +29,9 @@ window.FSD_EU = (function () {
     SK:'Kilencedik engedélyező országként október 16-án indult el a bevezetés (a Tesla Europe bejelentése szerint).',
     LV:'Tizedik engedélyező országként október 26-án jóváhagyta az FSD-t / TAD-ot (a Tesla Europe bejelentése szerint). Ezzel mindhárom balti állam engedélyező ország.',
     FI:'Tizenegyedik engedélyező országként november 11-én jóváhagyta a TAD-ot (korábban FSD); a Tesla Europe szerint a bevezetés hamarosan indul. Az első északi ország a listán – a téli körülményekkel kapcsolatos aggályok ellenére.',
-    FR:'Fordulat december 4-én: Philippe Tabarot közlekedési miniszter bejelentette, hogy Franciaország a december 15-i EU-s szavazáson <b>igennel szavaz</b> a TAD bevezetésére – a minisztérium műszaki szolgálatainak közúti tesztjei, a Tesla által a francia kérésre végrehajtott fejlesztések és a vállalt garanciák nyomán. Júliusban még elutasította (gyorshajtás, figyelem városi forgalomban). Kedvező EU-s döntés esetén a Tesla Franciaországban is bevezetheti a rendszert. Az EU népességének kb. 15,2%-a.',
-    SE:'A sebességhatár feletti, beállítható eltérés kikapcsolását kéri; aggályai vannak a téli körülmények miatt.',
-    DE:'A BMV (okt. 6.) szerint megállapodtak a Teslával: legfeljebb +10% a sebességhatár felett (eddig akár +50%), a rendszer pedig októbertől „Tesla Assisted Driving” (TAD) néven fut Európában. Németország „konstruktívan támogatja” az EU-s eljárást; formális szavazási ígéret nincs. A 2026.39.100-as szoftver (nov.) mindkét feltételt beépíti: TAD-név az autóban, max. +10% eltérés, amely minden út után 0%-ra áll vissza.',
+    FR:'Fordulat december 4-én: Philippe Tabarot közlekedési miniszter bejelentette, hogy Franciaország a december 15-i EU-s szavazáson <b>igennel szavaz</b> a TAD bevezetésére – a minisztérium műszaki szolgálatainak közúti tesztjei, a Tesla által a francia kérésre végrehajtott fejlesztések és a vállalt garanciák nyomán. Júliusban még elutasította (gyorshajtás, figyelem városi forgalomban). Kedvező EU-s döntés esetén a Tesla Franciaországban is bevezetheti a rendszert. Az EU népességének kb. 15,2%-a. <b>December 15-én az EU-s szavazás átment</b>, nemszavazat nélkül.',
+    SE:'A sebességhatár feletti, beállítható eltérés kikapcsolását kérte, és a téli körülmények miatt aggódott. A december 15-i EU-s szavazáson a Bizottság szerint egyetlen tagállam sem szavazott nemmel.',
+    DE:'A BMV (okt. 6.) szerint megállapodtak a Teslával: legfeljebb +10% a sebességhatár felett (eddig akár +50%), a rendszer pedig októbertől „Tesla Assisted Driving” (TAD) néven fut Európában. Németország „konstruktívan támogatja” az EU-s eljárást; formális szavazási ígéret nincs. A 2026.39.100-as szoftver (nov.) mindkét feltételt beépíti: TAD-név az autóban, max. +10% eltérés, amely minden út után 0%-ra áll vissza. <b>December 15-én az EU-s szavazás átment</b>; a Bizottság szerint egyetlen tagállam sem szavazott nemmel.',
     IT:'A legfrissebb: tizenkettedik engedélyező országként november 20-án jóváhagyta a TAD-ot (korábban FSD); a Tesla Europe szerint („Mamma, butta la pasta”) a bevezetés hamarosan indul. Az első nagy, 59 milliós ország a körben – egymagában majdnem megduplázza az engedélyező országok népességét.',
     ES:'Vizsgálja, nem ismerte el a holland jóváhagyást.',
     IE:'A Tesla egyeztet a hatósággal.',GR:'Vizsgálja; a sajtó szerint halad az elismerés felé.',
